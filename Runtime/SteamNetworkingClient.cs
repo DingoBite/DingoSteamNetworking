@@ -16,6 +16,7 @@ namespace DingoSteamNetworking
         public const string LOBBY_STATUS_KEY = "dingo.status";
         public const string LOBBY_VISIBILITY_KEY = "dingo.visibility";
 
+        // static: 4 — one owner controls Steam's process-wide networking lifecycle.
         private static SteamNetworkingClient _lifecycleOwner;
 
         private readonly SteamLobbyMembership _membership = new();
